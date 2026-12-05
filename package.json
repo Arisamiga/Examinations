@@ -10,7 +10,7 @@
     "format": "npx prettier . --write"
   },
   "dependencies": {
-    "astro": "^7.2.0"
+    "astro": "^7.4.7"
   },
   "devDependencies": {
     "prettier": "3.5.3",
