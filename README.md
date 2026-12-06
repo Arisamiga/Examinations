@@ -64,7 +64,7 @@ All examination materials are the copyright of the **State Examinations Commissi
 
 #### **Why doesn't my selected options showing up?**
 
-This can be for many reasons as the values selected might not be available. We aim to have as little restrictions to the choices as possible. Make sure to have all the values selected before clicking "Apply". If you are still having issues, please open an issue on GitHub.
+This can be for many reasons as the values selected might not be available. We aim to have as little restrictions to the choices as possible. Make sure to have all the values selected before clicking "View Papers". The results open in a new tab on the State Examinations Commission website. If you are still having issues, please open an issue on GitHub.
 
 #### **I am selecting a subject before 2019 for Junior Certificate but it doesnt show up**
 

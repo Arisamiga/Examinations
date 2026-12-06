@@ -2,7 +2,11 @@
 
 ---
 
-<button apply-Btn>Apply</button>
+<button apply-Btn>View Papers</button>
+<p class="notice">
+    Update: Exam papers now open in a new tab because examinations.ie does not allow them to be
+    displayed here.
+</p>
 
 <style>
     button {
@@ -24,6 +28,12 @@
         box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2);
         transform: scale(1.05);
         transition: 1s;
+    }
+
+    .notice {
+        max-width: 24rem;
+        margin: 0.5rem 0;
+        font-size: 0.875rem;
     }
 </style>
 
@@ -65,7 +75,7 @@
         const form = document.createElement('form');
         form.action = 'https://www.examinations.ie/exammaterialarchive/';
         form.method = 'POST';
-        form.target = 'responseFrame'; // Set the target to the iframe
+        form.target = '_blank';
 
         // Add input fields to the form in the specified order
         forminfo.forEach((item) => {
